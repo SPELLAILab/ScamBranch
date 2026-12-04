@@ -14,7 +14,7 @@ Rishi Ahuja · Kumar Prateek · Simranjit Singh
 
 Department of Information Technology, Dr. B. R. Ambedkar National Institute of Technology Jalandhar
 
-[Dataset](https://huggingface.co/datasets/rishia2220/scambranch) · [LoRA adapters](https://huggingface.co/rishia2220/scambranch-lora)
+[Supplementary material (PDF)](paper/supplement.pdf) · [Dataset](https://huggingface.co/datasets/rishia2220/scambranch) · [LoRA adapters](https://huggingface.co/rishia2220/scambranch-lora)
 
 ---
 
